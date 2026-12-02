@@ -835,8 +835,7 @@ T,http://unitsofmeasure.org,Tesla,,ucum-common,UCUM Common units,ucum-common,Ter
 {TmStp},http://unitsofmeasure.org,time stamp,,ucum-common,UCUM Common units,ucum-common,Terminology
 {titer},http://unitsofmeasure.org,titer,,ucum-common,UCUM Common units,ucum-common,Terminology
 [todd'U],http://unitsofmeasure.org,Todd unit,,ucum-common,UCUM Common units,ucum-common,Terminology
-Torr,http://unitsofmeasure.org,"Torr
-",,ucum-common,UCUM Common units,ucum-common,Terminology
+Torr,http://unitsofmeasure.org,"Torr",,ucum-common,UCUM Common units,ucum-common,Terminology
 10*12/L,http://unitsofmeasure.org,trillion per liter,,ucum-common,UCUM Common units,ucum-common,Terminology
 [oz_tr],http://unitsofmeasure.org,Troy ounce,,ucum-common,UCUM Common units,ucum-common,Terminology
 [tb'U],http://unitsofmeasure.org,tuberculin unit,,ucum-common,UCUM Common units,ucum-common,Terminology
